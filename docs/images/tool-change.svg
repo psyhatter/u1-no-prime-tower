@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="880" height="330" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#444"/>
+    </marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#1f77b4"/>
+    </marker>
+  </defs>
+
+  <!-- side view: back of the printer on the left, front on the right -->
+  <text x="40" y="28" font-size="13" fill="#666">Side view</text>
+  <text x="40" y="300" font-size="12" fill="#666">back</text>
+  <text x="560" y="300" font-size="12" fill="#666" text-anchor="end">front</text>
+
+  <!-- bed -->
+  <rect x="190" y="262" width="370" height="10" fill="#9aa3ab"/>
+  <!-- print -->
+  <path d="M330 262 L330 196 Q330 186 340 186 L440 186 Q450 186 450 196 L450 262 Z" fill="#e8332a"/>
+  <rect x="330" y="196" width="120" height="20" fill="#f2d22e"/>
+  <line x1="320" y1="172" x2="460" y2="172" stroke="#1f77b4" stroke-dasharray="4 3"/>
+  <text x="465" y="176" font-size="12" fill="#1f77b4">highest layer + 1.5 mm</text>
+
+  <!-- chute -->
+  <path d="M60 150 L130 150 L120 262 L70 262 Z" fill="#cfd6dc" stroke="#7d868e"/>
+  <text x="95" y="285" font-size="13" text-anchor="middle" fill="#333">purge chute</text>
+  <!-- purge blob -->
+  <path d="M92 175 q6 10 0 20 q-6 10 3 20" stroke="#2b2b2b" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+  <!-- nozzle over the chute -->
+  <path d="M86 118 L104 118 L99 140 L91 140 Z" fill="#555"/>
+  <!-- nozzle over the print -->
+  <path d="M431 160 L449 160 L444 182 L436 182 Z" fill="#555" opacity="0.45"/>
+
+  <!-- paths -->
+  <path d="M420 150 C 330 70, 200 70, 112 110" fill="none" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <circle cx="270" cy="77" r="12" fill="#444"/><text x="270" y="82" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+
+  <path d="M110 145 C 160 168, 300 172, 425 172" fill="none" stroke="#1f77b4" stroke-width="2" marker-end="url(#b)"/>
+  <circle cx="230" cy="160" r="12" fill="#1f77b4"/><text x="230" y="165" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+
+  <circle cx="45" cy="128" r="12" fill="#444"/><text x="45" y="133" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+  <circle cx="470" cy="210" r="12" fill="#444"/><text x="470" y="215" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+
+  <!-- legend -->
+  <g font-size="13" fill="#222">
+    <circle cx="610" cy="60" r="11" fill="#444"/><text x="610" y="65" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+    <text x="630" y="58">The next tool heats up</text>
+    <text x="630" y="75" fill="#666">while the current one still prints</text>
+
+    <circle cx="610" cy="115" r="11" fill="#444"/><text x="610" y="120" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+    <text x="630" y="113">Swap tools, go to the chute</text>
+    <text x="630" y="130" fill="#666">and wait for temperature there</text>
+
+    <circle cx="610" cy="170" r="11" fill="#444"/><text x="610" y="175" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+    <text x="630" y="168">Prime, cool, cut and wipe</text>
+    <text x="630" y="185" fill="#666">the purge drops into the chute</text>
+
+    <circle cx="610" cy="225" r="11" fill="#1f77b4"/><text x="610" y="230" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+    <text x="630" y="223">Return above the print</text>
+    <text x="630" y="240" fill="#666">then go down and print</text>
+  </g>
+</svg>
